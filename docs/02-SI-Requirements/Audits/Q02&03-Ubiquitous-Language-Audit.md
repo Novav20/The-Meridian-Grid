@@ -16,47 +16,47 @@ This audit evaluates the definitions, architectural patterns, trace citations, a
 
 |Item / Term|Attribution Status (Verified / Incorrect)|Grounding Status (Supported / Hallucinated)|Issues / Discrepancies Found|
 |:--|:--|:--|:--|
-|**Custom Widget Template**|Verified|Supported|Fully supported by [[Bellini_et_al_2022]] (p. 6, 8). No discrepancies found.|
-|**Grid Display Method**|Verified|Supported|Fully supported by [[Guo_et_al_2022]] (p. 207). Resource trade-off vs. 3D VR is explicitly stated in text.|
-|**Conventional Graphical Symbols (CGS)**|Verified|Supported|Fully supported by [[Dobrokhotov_et_al_2025]] (p. 872). No discrepancies found.|
-|**Mnemonic Diagram**|Verified|Supported|Fully supported by [[Dobrokhotov_et_al_2025]] (p. 872). Terminology aligns with substation AWS displays.|
-|**Protocol-Coupling Map Symbol**|Verified|Supported|Fully supported by [[Jiao_et_al_2018]] (p. 1, 4–5). No discrepancies found.|
-|**Snap4Industry**|Verified|Supported|Fully supported by [[Bellini_et_al_2022]] (p. 1, 5). No discrepancies found.|
-|**Optimized Production Planner**|Verified|Supported|Fully supported by [[Bellini_et_al_2022]] (p. 5–6, 9). No discrepancies found.|
-|**WYSIWYG Web-based SCADA**|Verified|Supported|Fully supported by [[Guo_et_al_2022]] (p. 202). No discrepancies found.|
-|**Substation Configuration Description (SCD) File**|Verified|Supported|Fully supported by [[Dobrokhotov_et_al_2025]] (p. 872, 875). No discrepancies found.|
-|**SyTrack SCADA System**|Verified|Supported|Fully supported by [[Dobrokhotov_et_al_2025]] (p. 872, 875). No discrepancies found.|
-|**Pipeline**|Verified|Supported|Fully supported by [[Grigat_et_al_2026]] (p. 3, 7). No discrepancies found.|
-|**Doberview**|Verified|Supported|Fully supported by [[Grigat_et_al_2026]] (p. 1, 8). Tech stack (Node.js & Bootstrap) confirmed verbatim.|
-|**IMetaData Interface**|Verified|Supported|Fully supported by [[Jiao_et_al_2018]] (p. 5–7). No discrepancies found.|
-|**IDataParser Interface**|Verified|Supported|Fully supported by [[Jiao_et_al_2018]] (p. 5–7). No discrepancies found.|
-|**Local HMI**|Verified|Supported|Fully supported by [[Villamar_et_al_2025]] (p. 3, 5). No discrepancies found.|
-|**Remote HMI**|Verified|Supported|Fully supported by [[Villamar_et_al_2025]] (p. 3, 5). No discrepancies found.|
-|**IoT App**|Verified|Supported|Fully supported by [[Bellini_et_al_2022]] (p. 5). No discrepancies found.|
-|**MQTT Protocol**|Verified|Supported|Fully supported by [[Guo_et_al_2022]] (p. 202). No discrepancies found.|
-|**Four-Level MQTT Topic Structure**|Verified|Supported|Fully supported by [[Guo_et_al_2022]] (p. 205). Taxonomy matches Table 2 verbatim.|
-|**Doberman**|Verified|Supported|Fully supported by [[Grigat_et_al_2026]] (p. 1). No discrepancies found.|
-|**Monitor**|Verified|Supported|Fully supported by [[Grigat_et_al_2026]] (p. 5). No discrepancies found.|
-|**Hypervisor**|Verified|Supported|Fully supported by [[Grigat_et_al_2026]] (p. 5). No discrepancies found.|
-|**Geo-Sensor Message Broker**|Verified|Supported|Fully supported by [[Jiao_et_al_2018]] (p. 1, 8). No discrepancies found.|
-|**Spatial-Communication Protocol**|Verified|Supported|Fully supported by [[Jiao_et_al_2018]] (p. 9). Full-duplex JSON payload behavior confirmed.|
-|**Digital Twin (DT)**|Verified|Supported|Fully supported by [[Koltsova_et_al_2026]] (p. 1–2). No discrepancies found.|
-|**Composite Architecture**|Verified|Supported|Fully supported by [[Koltsova_et_al_2026]] (p. 1, 11–12). No discrepancies found.|
-|**Unified Data Exchange Subsystem**|Verified|Supported|Fully supported by [[Koltsova_et_al_2026]] (p. 5). Function as API gateway caching JSON confirmed.|
-|**High Internal Cohesion / Loose Coupling**|Verified|Supported|Fully supported by [[Koltsova_et_al_2026]] (p. 1, 11). No discrepancies found.|
-|**Cyber-Physical Production Systems (CPPS)**|Verified|Supported|Fully supported by [[Villamar_et_al_2025]] (p. 1). No discrepancies found.|
-|**Hybrid IIoT Architecture**|Verified|Supported|Fully supported by [[Villamar_et_al_2025]] (p. 2). No discrepancies found.|
-|**Information Presentation Speed**|Verified|Supported|Fully supported by [[Tong_et_al_2026]] (p. 1, 3). Velocity unit (°/s) verified.|
-|**Situation Awareness Rating Technique (SART)**|Verified|Supported|Fully supported by [[Tong_et_al_2026]] (p. 4, 11). \(SA = \text{Understanding} - \text{Demand} + \text{Supply}\) equation verified.|
-|**Blink Rate**|Verified|Supported|Fully supported by [[Tong_et_al_2026]] (p. 1, 9). Inverse relationship with visual fatigue verified.|
-|**Critical Flicker Fusion (CFF)**|Verified|Supported|Fully supported by [[Tong_et_al_2026]] (p. 4). Temporal resolution drop verified.|
-|**ALARMS**|Verified|Supported|Fully supported by [[Verdejo_et_al_2026]] (p. 1). Multi-agent architecture mapping verified.|
-|**Cognitive Mirror**|Verified|Supported|Fully supported by [[Verdejo_et_al_2026]] (p. 2–3). Metacognitive prompt paradigm verified.|
-|**Analysis Agent**|Verified|Supported|Fully supported by [[Verdejo_et_al_2026]] (p. 2–3). SA L1–L2 5W+H model mapping verified.|
-|**Locutor Agent**|Verified|Supported|Fully supported by [[Verdejo_et_al_2026]] (p. 2–3). Primary NL interface / cognitive mirror verified.|
-|**Anticipation Agent**|Verified|Supported|Fully supported by [[Verdejo_et_al_2026]] (p. 3, 5). SA L3 weak-signal / anomaly detection verified.|
-|**Risk Manager Agent**|Verified|Supported|Fully supported by [[Verdejo_et_al_2026]] (p. 3, 5). Impact-likelihood asset threat mapping verified.|
-|**Simulation Agent**|Verified|Supported|Fully supported by [[Verdejo_et_al_2026]] (p. 3–4). Discrete-event / digital twin training verified.|
+|**Custom Widget Template**|Verified|Supported|Fully supported by [Bellini_et_al_2022](../Domain-Research/extractions/Bellini_et_al_2022.md) (p. 6, 8). No discrepancies found.|
+|**Grid Display Method**|Verified|Supported|Fully supported by [Guo_et_al_2022](../Domain-Research/extractions/Guo_et_al_2022.md) (p. 207). Resource trade-off vs. 3D VR is explicitly stated in text.|
+|**Conventional Graphical Symbols (CGS)**|Verified|Supported|Fully supported by [Dobrokhotov_et_al_2025](../Domain-Research/extractions/Dobrokhotov_et_al_2025.md) (p. 872). No discrepancies found.|
+|**Mnemonic Diagram**|Verified|Supported|Fully supported by [Dobrokhotov_et_al_2025](../Domain-Research/extractions/Dobrokhotov_et_al_2025.md) (p. 872). Terminology aligns with substation AWS displays.|
+|**Protocol-Coupling Map Symbol**|Verified|Supported|Fully supported by [Jiao_et_al_2018](../Domain-Research/extractions/Jiao_et_al_2018.md) (p. 1, 4–5). No discrepancies found.|
+|**Snap4Industry**|Verified|Supported|Fully supported by [Bellini_et_al_2022](../Domain-Research/extractions/Bellini_et_al_2022.md) (p. 1, 5). No discrepancies found.|
+|**Optimized Production Planner**|Verified|Supported|Fully supported by [Bellini_et_al_2022](../Domain-Research/extractions/Bellini_et_al_2022.md) (p. 5–6, 9). No discrepancies found.|
+|**WYSIWYG Web-based SCADA**|Verified|Supported|Fully supported by [Guo_et_al_2022](../Domain-Research/extractions/Guo_et_al_2022.md) (p. 202). No discrepancies found.|
+|**Substation Configuration Description (SCD) File**|Verified|Supported|Fully supported by [Dobrokhotov_et_al_2025](../Domain-Research/extractions/Dobrokhotov_et_al_2025.md) (p. 872, 875). No discrepancies found.|
+|**SyTrack SCADA System**|Verified|Supported|Fully supported by [Dobrokhotov_et_al_2025](../Domain-Research/extractions/Dobrokhotov_et_al_2025.md) (p. 872, 875). No discrepancies found.|
+|**Pipeline**|Verified|Supported|Fully supported by [Grigat_et_al_2026](../Domain-Research/extractions/Grigat_et_al_2026.md) (p. 3, 7). No discrepancies found.|
+|**Doberview**|Verified|Supported|Fully supported by [Grigat_et_al_2026](../Domain-Research/extractions/Grigat_et_al_2026.md) (p. 1, 8). Tech stack (Node.js & Bootstrap) confirmed verbatim.|
+|**IMetaData Interface**|Verified|Supported|Fully supported by [Jiao_et_al_2018](../Domain-Research/extractions/Jiao_et_al_2018.md) (p. 5–7). No discrepancies found.|
+|**IDataParser Interface**|Verified|Supported|Fully supported by [Jiao_et_al_2018](../Domain-Research/extractions/Jiao_et_al_2018.md) (p. 5–7). No discrepancies found.|
+|**Local HMI**|Verified|Supported|Fully supported by [Villamar_et_al_2025](../Domain-Research/extractions/Villamar_et_al_2025.md) (p. 3, 5). No discrepancies found.|
+|**Remote HMI**|Verified|Supported|Fully supported by [Villamar_et_al_2025](../Domain-Research/extractions/Villamar_et_al_2025.md) (p. 3, 5). No discrepancies found.|
+|**IoT App**|Verified|Supported|Fully supported by [Bellini_et_al_2022](../Domain-Research/extractions/Bellini_et_al_2022.md) (p. 5). No discrepancies found.|
+|**MQTT Protocol**|Verified|Supported|Fully supported by [Guo_et_al_2022](../Domain-Research/extractions/Guo_et_al_2022.md) (p. 202). No discrepancies found.|
+|**Four-Level MQTT Topic Structure**|Verified|Supported|Fully supported by [Guo_et_al_2022](../Domain-Research/extractions/Guo_et_al_2022.md) (p. 205). Taxonomy matches Table 2 verbatim.|
+|**Doberman**|Verified|Supported|Fully supported by [Grigat_et_al_2026](../Domain-Research/extractions/Grigat_et_al_2026.md) (p. 1). No discrepancies found.|
+|**Monitor**|Verified|Supported|Fully supported by [Grigat_et_al_2026](../Domain-Research/extractions/Grigat_et_al_2026.md) (p. 5). No discrepancies found.|
+|**Hypervisor**|Verified|Supported|Fully supported by [Grigat_et_al_2026](../Domain-Research/extractions/Grigat_et_al_2026.md) (p. 5). No discrepancies found.|
+|**Geo-Sensor Message Broker**|Verified|Supported|Fully supported by [Jiao_et_al_2018](../Domain-Research/extractions/Jiao_et_al_2018.md) (p. 1, 8). No discrepancies found.|
+|**Spatial-Communication Protocol**|Verified|Supported|Fully supported by [Jiao_et_al_2018](../Domain-Research/extractions/Jiao_et_al_2018.md) (p. 9). Full-duplex JSON payload behavior confirmed.|
+|**Digital Twin (DT)**|Verified|Supported|Fully supported by [Koltsova_et_al_2026](../Domain-Research/extractions/Koltsova_et_al_2026.md) (p. 1–2). No discrepancies found.|
+|**Composite Architecture**|Verified|Supported|Fully supported by [Koltsova_et_al_2026](../Domain-Research/extractions/Koltsova_et_al_2026.md) (p. 1, 11–12). No discrepancies found.|
+|**Unified Data Exchange Subsystem**|Verified|Supported|Fully supported by [Koltsova_et_al_2026](../Domain-Research/extractions/Koltsova_et_al_2026.md) (p. 5). Function as API gateway caching JSON confirmed.|
+|**High Internal Cohesion / Loose Coupling**|Verified|Supported|Fully supported by [Koltsova_et_al_2026](../Domain-Research/extractions/Koltsova_et_al_2026.md) (p. 1, 11). No discrepancies found.|
+|**Cyber-Physical Production Systems (CPPS)**|Verified|Supported|Fully supported by [Villamar_et_al_2025](../Domain-Research/extractions/Villamar_et_al_2025.md) (p. 1). No discrepancies found.|
+|**Hybrid IIoT Architecture**|Verified|Supported|Fully supported by [Villamar_et_al_2025](../Domain-Research/extractions/Villamar_et_al_2025.md) (p. 2). No discrepancies found.|
+|**Information Presentation Speed**|Verified|Supported|Fully supported by [Tong_et_al_2026](../Domain-Research/extractions/Tong_et_al_2026.md) (p. 1, 3). Velocity unit (°/s) verified.|
+|**Situation Awareness Rating Technique (SART)**|Verified|Supported|Fully supported by [Tong_et_al_2026](../Domain-Research/extractions/Tong_et_al_2026.md) (p. 4, 11). \(SA = \text{Understanding} - \text{Demand} + \text{Supply}\) equation verified.|
+|**Blink Rate**|Verified|Supported|Fully supported by [Tong_et_al_2026](../Domain-Research/extractions/Tong_et_al_2026.md) (p. 1, 9). Inverse relationship with visual fatigue verified.|
+|**Critical Flicker Fusion (CFF)**|Verified|Supported|Fully supported by [Tong_et_al_2026](../Domain-Research/extractions/Tong_et_al_2026.md) (p. 4). Temporal resolution drop verified.|
+|**ALARMS**|Verified|Supported|Fully supported by [Verdejo_et_al_2026](../Domain-Research/extractions/Verdejo_et_al_2026.md) (p. 1). Multi-agent architecture mapping verified.|
+|**Cognitive Mirror**|Verified|Supported|Fully supported by [Verdejo_et_al_2026](../Domain-Research/extractions/Verdejo_et_al_2026.md) (p. 2–3). Metacognitive prompt paradigm verified.|
+|**Analysis Agent**|Verified|Supported|Fully supported by [Verdejo_et_al_2026](../Domain-Research/extractions/Verdejo_et_al_2026.md) (p. 2–3). SA L1–L2 5W+H model mapping verified.|
+|**Locutor Agent**|Verified|Supported|Fully supported by [Verdejo_et_al_2026](../Domain-Research/extractions/Verdejo_et_al_2026.md) (p. 2–3). Primary NL interface / cognitive mirror verified.|
+|**Anticipation Agent**|Verified|Supported|Fully supported by [Verdejo_et_al_2026](../Domain-Research/extractions/Verdejo_et_al_2026.md) (p. 3, 5). SA L3 weak-signal / anomaly detection verified.|
+|**Risk Manager Agent**|Verified|Supported|Fully supported by [Verdejo_et_al_2026](../Domain-Research/extractions/Verdejo_et_al_2026.md) (p. 3, 5). Impact-likelihood asset threat mapping verified.|
+|**Simulation Agent**|Verified|Supported|Fully supported by [Verdejo_et_al_2026](../Domain-Research/extractions/Verdejo_et_al_2026.md) (p. 3–4). Discrete-event / digital twin training verified.|
 
 ---
 
